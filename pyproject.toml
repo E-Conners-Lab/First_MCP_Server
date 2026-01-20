@@ -3,7 +3,12 @@ name = "mcp-lab"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "mcp>=1.25.0",
+    "python-dotenv>=1.2.1",
+    "scrapli[asyncssh]>=2025.1.30",
+    "pyats[full]>=24.0",
+]
 
 [tool.uv.workspace]
 members = [
