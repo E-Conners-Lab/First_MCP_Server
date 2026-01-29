@@ -6,6 +6,7 @@ from scrapli import AsyncScrapli
 from pydantic import BaseModel, Field
 from genie.testbed import load as load_testbed
 
+
 # load environment variable from .env
 load_dotenv()
 
@@ -39,7 +40,6 @@ class DeviceConfig(BaseModel):
     """Input model for sending configuration to devices."""
     device: str = Field(..., description="Device name (r1, r2)")
     config: list[str] = Field(..., description="List of configuration commands to send")
-
 
 def build_testbed(device_name: str, host: str) -> dict:
     """Build a pyATS testbed dictionary for a single device."""
